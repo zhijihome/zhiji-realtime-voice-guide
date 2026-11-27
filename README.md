@@ -4,9 +4,11 @@
 
 ## 阅读技术教程
 
-📘 **[《知己 25 VOICE：实时双向语音技术实现、API 替代与成本模型》](./docs/知己25_实时语音技术实现与API替代.md)**
+📘 **[《知己 25 VOICE：实时双向语音技术实现、API 替代与成本模型》](./docs/知己25_实时语音技术实现与API替代.md)**（R2 · 2026-11-27 更新）
 
-包括：AudioWorklet + PCM16 + WebSocket、流式 STT/ASR、VAD 与 Turn Policy、流式文本与可发声分块、本地 Qwen3-TTS、Barge-in / EchoGuard、PlaybackGate、ElevenLabs 等 API 适配思路、成本测算、真机踩坑和可复现的开发阶段。
+包括：AudioWorklet + PCM16 + WebSocket、流式 STT/ASR、VAD 与 Turn Policy、流式文本与可发声分块、本地 Qwen3-TTS、Barge-in / EchoGuard、PlaybackGate、ElevenLabs 等 API 适配思路、成本测算、真机踩坑和可复现的开发阶段。**R2 新增「附录二」：SIP 电话腿上线（原生来电界面/锁屏响铃/远端 AEC）、情绪耳朵与升级后的本地嗓子/听写、真实通话延迟实测、以及与开源 speech-to-speech 方案的对照和下一步判说完（Smart Turn）路线。**
+
+📞 **《知己25双工电话技术说明_视觉优化版》**：[PDF](./docs/知己25双工电话技术说明_视觉优化版.pdf)——电话腿的完整技术说明。
 
 ### API 成本一眼看懂
 
@@ -34,7 +36,7 @@
 ### 署名
 
 - **知己 25 VOICE 技术分享**：ZHIJI HOME
-- **一线工程补充**：临（Lin），2026-10-11
+- **一线工程补充**：临（Lin），2026-10-11 初版、2026-11-27 附录二
 
 **致谢：** 感谢在研发过程中给予我们启发的学术论文作者、开源社区贡献者与技术分享者。知己的系统设计、工程集成和验证工作由团队持续研究与实践完成；对实际采用的第三方组件，我们遵守其适用的开源许可证及署名要求。
 
